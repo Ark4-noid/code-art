@@ -12,7 +12,7 @@ lands.
 
 | Piece | What it is |
 | --- | --- |
-| [`mar-de-fondo`](pieces/mar-de-fondo) | The sea that closes my portfolio, rewritten as 23 lines of text-mode JavaScript: a sea in perspective, swell, foam, a coastline, a sun with its halo and reflection, and a sunrise. 16 s, seamless loop. |
+| [`mar-de-fondo`](pieces/mar-de-fondo) | The sea that closes my portfolio, rewritten as 24 lines of text-mode JavaScript: a sea in perspective, swell, foam, a coastline, a sun with its halo and reflection, and a sunrise. 16 s, seamless loop. |
 
 ## How it works
 
