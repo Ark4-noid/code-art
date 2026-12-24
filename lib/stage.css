@@ -1,0 +1,24 @@
+@font-face { font-family: 'Inter'; src: url('/node_modules/@fontsource-variable/inter/files/inter-latin-wght-normal.woff2') format('woff2'); font-weight: 100 900; }
+@font-face { font-family: 'DM Mono'; src: url('/node_modules/@fontsource/dm-mono/files/dm-mono-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'Instrument Serif'; src: url('/node_modules/@fontsource/instrument-serif/files/instrument-serif-latin-400-italic.woff2') format('woff2'); font-style: italic; }
+
+:root { --carbon: #131413; --salt: #f2f0e9; --oxide: #ff5228; --mist: #bccad3; --surface: #1b1d1b; --border: #393e3c; }
+* { margin: 0; box-sizing: border-box; }
+html { background: #000; }
+body { width: 1080px; height: 1920px; overflow: hidden; position: relative; background: var(--carbon); color: var(--salt); font-family: 'Inter', sans-serif; }
+#art { position: absolute; left: 0; top: 0; }
+.text { position: absolute; }
+
+/* The editor: a card that stays clear of the reel's caption (bottom) and button column (right). */
+.editor { position: absolute; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.editor .tab { height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 22px; border-bottom: 1px solid var(--border); font: 400 19px 'DM Mono', monospace; letter-spacing: 0.04em; color: var(--mist); }
+.editor .tab b { width: 10px; height: 10px; border-radius: 50%; background: var(--oxide); }
+.editor pre { font: 400 var(--code-size, 21px) / var(--code-line, 29px) 'DM Mono', monospace; color: rgba(188, 202, 211, 0.82); padding: 8px 0; white-space: pre; }
+.editor pre div { height: var(--code-line, 29px); padding-left: 14px; }
+.editor .n { display: inline-block; width: 42px; color: #5b625f; }
+.editor .on { background: rgba(255, 82, 40, 0.13); box-shadow: inset 4px 0 0 var(--oxide); color: var(--salt); }
+.editor .sel { background: rgba(188, 202, 211, 0.22); }
+.editor .k { color: var(--oxide); }
+.editor .d { color: var(--salt); }
+.editor .c { color: #7a8380; }
+.editor .cur { display: inline-block; width: 0.6em; height: 1.05em; vertical-align: -0.18em; background: var(--salt); }
