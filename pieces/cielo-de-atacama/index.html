@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es">
+  <meta charset="utf-8" />
+  <title>Cielo de Atacama</title>
+  <link rel="stylesheet" href="/lib/stage.css" />
+  <style>
+    /* About a quarter of the frame, ending where the reel's caption begins. */
+    .editor { left: 60px; top: 1032px; width: 860px; height: 504px; --tab: 40px; --code-size: 18px; --code-line: 26px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4), 0 20px 60px rgba(19, 20, 19, 0.8); }
+    .card b { font-size: 60px; font-weight: 500; letter-spacing: -0.04em; line-height: 1.02; }
+    .card em { font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 74px; letter-spacing: -0.02em; }
+    .card small { margin-top: 22px; font: 400 32px 'DM Mono', monospace; color: var(--oxide); }
+  </style>
+  <canvas id="art"></canvas>
+  <div class="editor">
+    <div class="tab"><b></b>cielo.js<span>CIELO DE ATACAMA · 23°39' S</span></div>
+    <div class="view">
+      <pre></pre>
+      <div class="dial" id="exposicion"><em style="left: 0">0 h</em><output></output><em style="right: 0">6 h</em><i></i><u></u></div>
+    </div>
+    <div class="card" id="cierre"><b>Esto vive en <em>mi portafolio</em></b><small>danielsuares.com</small></div>
+  </div>
+  <script type="module" src="./piece.js"></script>
+</html>
