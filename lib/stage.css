@@ -11,8 +11,9 @@ body { width: 1080px; height: 1920px; overflow: hidden; position: relative; back
 
 /* The editor: a card that stays clear of the reel's caption (bottom) and button column (right). */
 .editor { position: absolute; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
-.editor .tab { height: 48px; display: flex; align-items: center; gap: 12px; padding: 0 22px; border-bottom: 1px solid var(--border); font: 400 19px 'DM Mono', monospace; letter-spacing: 0.04em; color: var(--mist); }
+.editor .tab { height: var(--tab, 48px); display: flex; align-items: center; gap: 12px; padding: 0 22px; border-bottom: 1px solid var(--border); font: 400 19px 'DM Mono', monospace; letter-spacing: 0.04em; color: var(--mist); }
 .editor .tab b { width: 10px; height: 10px; border-radius: 50%; background: var(--oxide); }
+.editor .view { overflow: hidden; height: calc(100% - var(--tab, 48px)); position: relative; }
 .editor pre { font: 400 var(--code-size, 21px) / var(--code-line, 29px) 'DM Mono', monospace; color: rgba(188, 202, 211, 0.82); padding: 8px 0; white-space: pre; }
 .editor pre div { height: var(--code-line, 29px); padding-left: 14px; }
 .editor .n { display: inline-block; width: 42px; color: #5b625f; }
@@ -22,3 +23,5 @@ body { width: 1080px; height: 1920px; overflow: hidden; position: relative; back
 .editor .d { color: var(--salt); }
 .editor .c { color: #7a8380; }
 .editor .cur { display: inline-block; width: 0.6em; height: 1.05em; vertical-align: -0.18em; background: var(--salt); }
+.editor .tab span { margin-left: auto; opacity: 0.7; font-size: 0.86em; letter-spacing: 0.12em; }
+.editor .card { position: absolute; inset: 0; background: var(--surface); display: flex; flex-direction: column; justify-content: center; padding: 0 44px; opacity: 0; }
