@@ -4,19 +4,17 @@
   <title>Mar de fondo</title>
   <link rel="stylesheet" href="/lib/stage.css" />
   <style>
-    .kicker { left: 72px; top: 250px; font: 400 24px 'DM Mono', monospace; letter-spacing: 0.16em; color: var(--mist); display: flex; align-items: center; gap: 16px; }
-    .kicker i { width: 15px; height: 15px; border-radius: 50%; background: var(--oxide); }
-    .frase { left: 72px; top: 300px; width: 500px; font-size: 66px; font-weight: 500; letter-spacing: -0.04em; line-height: 1; }
-    .frase em { font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 80px; letter-spacing: -0.02em; }
-    .frase small { display: block; margin-top: 20px; font: 400 32px 'DM Mono', monospace; letter-spacing: 0; color: var(--oxide); }
-    .orilla { left: 72px; right: 160px; top: 966px; display: flex; justify-content: space-between; font: 400 19px 'DM Mono', monospace; letter-spacing: 0.14em; color: var(--mist); opacity: 0.75; }
-    .editor { left: 60px; top: 1006px; width: 860px; height: 530px; --code-size: 20px; }
+    /* A quarter of the frame, ending where the reel's caption begins. */
+    .editor { left: 60px; top: 1088px; width: 860px; height: 448px; --tab: 40px; --code-size: 19px; --code-line: 28px; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4), 0 20px 60px rgba(19, 20, 19, 0.8); }
+    .card b { font-size: 60px; font-weight: 500; letter-spacing: -0.04em; line-height: 1.02; }
+    .card em { font-family: 'Instrument Serif', serif; font-weight: 400; font-size: 74px; letter-spacing: -0.02em; }
+    .card small { margin-top: 22px; font: 400 32px 'DM Mono', monospace; color: var(--oxide); }
   </style>
   <canvas id="art"></canvas>
-  <div class="text kicker"><i></i>MAR DE FONDO</div>
-  <div class="text frase" id="titulo">El mar de mi portafolio,<br /><em>línea a línea</em></div>
-  <div class="text frase" id="cierre">Esto vive en<br /><em>mi portafolio</em><small>danielsuares.com</small></div>
-  <div class="text orilla"><span>23°39' S &nbsp; 70°24' W</span><span>ANTOFAGASTA, CHILE</span></div>
-  <div class="editor"><div class="tab"><b></b>mar.js</div><pre></pre></div>
+  <div class="editor">
+    <div class="tab"><b></b>mar.js<span>MAR DE FONDO · 23°39' S · 70°24' W</span></div>
+    <div class="view"><pre></pre></div>
+    <div class="card" id="cierre"><b>Esto vive en <em>mi portafolio</em></b><small>danielsuares.com</small></div>
+  </div>
   <script type="module" src="./piece.js"></script>
 </html>
