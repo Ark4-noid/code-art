@@ -1,0 +1,21 @@
+{
+  "name": "code-art",
+  "version": "0.1.0",
+  "description": "Code-art pieces by Daniel Suares: generative scenes drawn with text, rendered to video from the browser.",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "author": "Daniel Suares (https://danielsuares.com)",
+  "scripts": {
+    "dev": "node lib/serve.mjs",
+    "render": "node lib/render.mjs",
+    "still": "node lib/render.mjs --still",
+    "check": "node lib/render.mjs --check"
+  },
+  "dependencies": {
+    "@fontsource-variable/inter": "^5.1.0",
+    "@fontsource/dm-mono": "^5.1.0",
+    "@fontsource/instrument-serif": "^5.1.0",
+    "playwright-core": "^1.49.0"
+  }
+}
